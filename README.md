@@ -7,9 +7,6 @@ Eh? Error Handling?
 
 This package is based on the [github.com/lufia/try](github.com/lufia/try) package but some APIs are changed.
 
-[![GoDev][godev-image]][godev-url]
-[![Actions Status][actions-image]][actions-url]
-
 ## Supported Architectures
 
 * amd64
@@ -101,8 +98,3 @@ func GetAlerts(w http.ResponseWriter, r *http.Request) {
 	...
 }
 ```
-
-[godev-image]: https://pkg.go.dev/badge/github.com/eihigh/eh
-[godev-url]: https://pkg.go.dev/github.com/eihigh/eh
-[actions-image]: https://github.com/eihigh/eh/actions/workflows/test.yml/badge.svg
-[actions-url]: https://github.com/eihigh/eh/actions/workflows/test.yml
